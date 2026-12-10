@@ -1,5 +1,4 @@
 PARKING RESERVATION & MANAGEMENT SYSTEM
-
 =======================================
 
 
@@ -11,7 +10,6 @@ A desktop Parking Management and Slot Reservation application built in Java (Swi
 
 
 KEY FEATURES
-
 ------------
 
 - User Management (`User.java`): Handles user profiles, roles/permissions, and authentication workflows.
@@ -27,7 +25,6 @@ KEY FEATURES
 
 
 PROJECT STRUCTURE
-
 -----------------
 
 - ParkingApp.java       Main application entry point and primary Swing GUI controller
@@ -47,7 +44,6 @@ PROJECT STRUCTURE
 
 
 GETTING STARTED
-
 ---------------
 
 1. Prerequisites:
@@ -71,7 +67,6 @@ GETTING STARTED
 
 
 NOTES
-
 -----
 
 - Built as a Java object-oriented programming and GUI application project.
